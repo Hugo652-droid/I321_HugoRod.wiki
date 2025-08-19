@@ -2,6 +2,8 @@
 ## Git bash
 Au début je suis allé sur le site git et j'ai installé le app avec le "LST". Puis j'ai laissé les configuration de base.
 
+Lors du laboratoire, il est demander d'installer la version 2.51.0 mais celle-ci n'est pas disponible mais avec le "git update".
+
 Preuve de l'installation :
 
 <img width="200" height="29" alt="image" src="https://github.com/user-attachments/assets/79fdbb31-fa4e-4bf5-8e4a-c0a6d24d3eac" />

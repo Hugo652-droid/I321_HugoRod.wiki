@@ -1,4 +1,3 @@
-# configuration de l'environnement de travail
 
 ## Git bash
 Au début je suis allé sur le site git et j'ai installé le app avec le "LST". Puis j'ai laissé les configuration de base.

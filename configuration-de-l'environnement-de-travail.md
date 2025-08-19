@@ -1,6 +1,6 @@
 
 ## Git bash
-Au début je suis allé sur le site git et j'ai installé le app avec le "LTS". Puis j'ai laissé les configuration de base.
+Au début je suis allé sur le site git et j'ai installé l'app avec le "LTS". Puis j'ai laissé les configuration de base.
 
 Lors du laboratoire, il est demander d'installer la version 2.51.0 mais celle-ci n'est pas disponible mais avec le "git update".
 
@@ -11,7 +11,7 @@ Preuve de l'installation :
 [Lien installation git](https://git-scm.com/downloads/win)
 
 ## Node.js
-Au début je suis allé sur le site git et j'ai installé le app avec le "LTS". Puis je n'ai pas fait d'installation spécifique et laissé les chemain d'accés par défaut.
+Au début je suis allé sur le site git et j'ai installé l'app avec le "LTS". Puis je n'ai pas fait d'installation spécifique et laissé les chemain d'accés par défaut.
 
 Preuve de l'instllation :
 

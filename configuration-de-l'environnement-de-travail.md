@@ -53,4 +53,10 @@ Preuve de l'instalation :
 <img width="109" height="55" alt="image" src="https://github.com/user-attachments/assets/6f74577f-02fa-4976-84ba-a11e8389b8e4" />
 
 
-
+## Les emplacements d'installation
+| Logiciel | Path |
+|--|--|
+| NPM | C:\Users\<nom_user>\AppData\Roaming\npm |
+| Git | C:\Program Files\Git |
+| Node.js | C:\Users\<nom_user>\AppData\Roaming\npm\node_modules |
+| Webstorm | C:\Users\<nom_user>\AppData\Local\JetBrains\WebStorm2025.2 |

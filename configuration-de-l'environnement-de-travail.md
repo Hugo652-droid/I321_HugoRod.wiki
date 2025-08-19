@@ -31,6 +31,8 @@ Preuve de l'instalation :
 ## NPM
 Vu que nous avions déja une version npm qui c'est installer avec node.js. Pour la mettre à jour il suift d'entrer :
 
+[Lien de documentation de NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+
 ```
 npm install -g npm
 ```

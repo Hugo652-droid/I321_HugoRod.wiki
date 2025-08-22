@@ -6,7 +6,10 @@ Lors du laboratoire, il est demander d'installer la version 2.51.0 mais celle-ci
 
 Preuve de l'installation :
 
-<img width="200" height="29" alt="image" src="https://github.com/user-attachments/assets/79fdbb31-fa4e-4bf5-8e4a-c0a6d24d3eac" />
+```Bash
+$ git --version
+git version 2.50.1.windows.1
+```
 
 [Lien installation git](https://git-scm.com/downloads/win)
 
@@ -15,7 +18,10 @@ Au début je suis allé sur le site git et j'ai installé l'app avec le "LTS". P
 
 Preuve de l'instllation :
 
-<img width="112" height="54" alt="image" src="https://github.com/user-attachments/assets/10f55f05-d327-46d0-acb0-c8b89788ad8c" />
+```PS
+> node -v
+v22.18.0
+```
 
 [Lien installation node.js](https://nodejs.org/en/download)
 
@@ -50,13 +56,16 @@ added 1 package in 4s
 
 Preuve de l'instalation :
 
-<img width="109" height="55" alt="image" src="https://github.com/user-attachments/assets/6f74577f-02fa-4976-84ba-a11e8389b8e4" />
+```PS
+> npm -v
+11.5.2
+```
 
 
 ## Les emplacements d'installation
 | Logiciel | Path |
 |--|--|
-| NPM | C:\Users\<nom_user>\AppData\Roaming\npm |
-| Git | C:\Program Files\Git |
-| Node.js | C:\Users\<nom_user>\AppData\Roaming\npm\node_modules |
+| NPM | >where npm |
+| Git | >where git |
+| Node.js | >where node |
 | Webstorm | C:\Users\<nom_user>\AppData\Local\JetBrains\WebStorm2025.2 |

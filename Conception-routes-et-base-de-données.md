@@ -1,13 +1,18 @@
 ## Les routes
 
-### Routes pizza
+### Routes pizzas
 | Routes | Fonction | Type de retour | Type Entré |
 | -- | -- | -- | -- |
 | GET /api/v1/pizzas | Retourne toutes les pizzas de la BD | Json | Aucune |
 | GET /api/v1/pizzas/:id | Retourne une pizza de la BD | Json | Int(id) |
 | POST /api/v1/pizzas + Body | Crée une nouvelle pizza dans la BD | Json (confirmation) | Json |
-| PUT /api/v1/pizzas/:id + Body | Modifier une pizza | Json (Confirmation) | Json + Int(id) |
+| PUT /api/v1/pizzas/:id + Body | Modifier entierement une pizza | Json (Confirmation) | Json + Int(id) |
+| PATCH /api/v1/pizzas/:id + Body | Modifier particellement une pizza | Json (Confirmation) | Json + Int(id) |
 | DELETE /api/v1/pizzas/:id | Suppértion d'une pizza | Json (Confirmation) | Int(id) |
+
+## Routes ingredents
+
+//TODO
 
 ## MCD
 
@@ -15,7 +20,4 @@
 
 ## MLD
 
-<img width="522" height="481" alt="MLD" src="https://github.com/user-attachments/assets/40679967-6dae-4ce4-a671-c5ffb8f3b8d7" />
-
-
-
+<img width="522" height="632" alt="MLD" src="https://github.com/user-attachments/assets/b6a2f45e-3af2-4bf1-bf2c-83dcba684e4f" />

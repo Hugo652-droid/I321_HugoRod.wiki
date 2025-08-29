@@ -10,7 +10,7 @@
 | PATCH /api/v1/pizzas/:id + Body | Modifier particellement une pizza | Json (Confirmation) | Json + Int(id) |
 | DELETE /api/v1/pizzas/:id | Suppértion d'une pizza | Json (Confirmation) | Int(id) |
 
-## Routes ingredents
+### Routes ingredents
 
 | Routes | Fonction | Type de retour | Type Entré |
 | -- | -- | -- | -- |

@@ -12,7 +12,14 @@
 
 ## Routes ingredents
 
-//TODO
+| Routes | Fonction | Type de retour | Type Entré |
+| -- | -- | -- | -- |
+| GET /api/v1/ingredents| Retourne toutes les ingredents de la BD | Json | Aucune |
+| GET /api/v1/ingredents/:id | Retourne une ingredents de la BD | Json | Int(id) |
+| POST /api/v1/ingredents+ Body | Crée une nouvelle ingredents dans la BD | Json (confirmation) | Json |
+| PUT /api/v1/ingredents/:id + Body | Modifier entierement une ingredents | Json (Confirmation) | Json + Int(id) |
+| PATCH /api/v1/ingredents/:id + Body | Modifier particellement une ingredents | Json (Confirmation) | Json + Int(id) |
+| DELETE /api/v1/ingredents/:id | Suppértion d'une ingredents | Json (Confirmation) | Int(id) |
 
 ## MCD
 

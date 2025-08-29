@@ -5,9 +5,9 @@
 | -- | -- | -- | -- |
 | GET /api/v1/pizzas | Retourne toutes les pizzas de la BD | Json | Aucune |
 | GET /api/v1/pizzas/:id | Retourne une pizza de la BD | Json | Int(id) |
-| POST /api/v1/pizzas + Body | Crée une nouvelle pizza dans la BD | Json (confirmation) | Json |
-| PUT /api/v1/pizzas/:id + Body | Modifier entierement une pizza | Json (Confirmation) | Json + Int(id) |
-| PATCH /api/v1/pizzas/:id + Body | Modifier particellement une pizza | Json (Confirmation) | Json + Int(id) |
+| POST /api/v1/pizzas + Body | Crée une nouvelle pizza dans la BD | Json (confirmation) | Json {"name": "...", "price": "...", "img_url": "..."} |
+| PUT /api/v1/pizzas/:id + Body | Modifier entierement une pizza | Json (Confirmation) | Json "name": "...", "price": "...", "img_url": "..."} + Int(id) |
+| PATCH /api/v1/pizzas/:id + Body | Modifier particellement une pizza | Json (Confirmation) | Json "name": "...", "price": "...", "img_url": "..."} + Int(id) |
 | DELETE /api/v1/pizzas/:id | Suppértion d'une pizza | Json (Confirmation) | Int(id) |
 
 ### Routes ingredents
@@ -15,10 +15,10 @@
 | Routes | Fonction | Type de retour | Type Entré |
 | -- | -- | -- | -- |
 | GET /api/v1/ingredents| Retourne toutes les ingredents de la BD | Json | Aucune |
-| GET /api/v1/ingredents/:id | Retourne une ingredents de la BD | Json | Int(id) |
-| POST /api/v1/ingredents+ Body | Crée une nouvelle ingredents dans la BD | Json (confirmation) | Json |
-| PUT /api/v1/ingredents/:id + Body | Modifier entierement une ingredents | Json (Confirmation) | Json + Int(id) |
-| PATCH /api/v1/ingredents/:id + Body | Modifier particellement une ingredents | Json (Confirmation) | Json + Int(id) |
+| GET /api/v1/ingredents/:id | Retourne une ingredent de la BD | Json | Int(id) |
+| POST /api/v1/ingredents + Body | Crée une nouvelle ingredents dans la BD | Json (confirmation) | Json {"name": "..."} |
+| PUT /api/v1/ingredents/:id + Body | Modifier entierement une ingredents | Json (Confirmation) | Json {"name": "..."} + Int(id) |
+| PATCH /api/v1/ingredents/:id + Body | Modifier particellement une ingredents | Json (Confirmation) | Json {"name": "..."} + Int(id) |
 | DELETE /api/v1/ingredents/:id | Suppértion d'une ingredents | Json (Confirmation) | Int(id) |
 
 ## MCD
